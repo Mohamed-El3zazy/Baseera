@@ -1,0 +1,50 @@
+# Environment & Secrets
+.env
+*.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+
+# Node / React Native
+node_modules/
+npm-debug.log*
+yarn-error.log
+.expo/
+android/
+ios/
+*.keystore
+!debug.keystore
+
+# AI Models (too large for git)
+src/ai/models/*.pt
+src/ai/models/*.onnx
+src/ai/models/*.pkl
+src/ai/datasets/raw/
+src/ai/datasets/augmented/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Azure
+.azure/
+azuredeploy.parameters.json
